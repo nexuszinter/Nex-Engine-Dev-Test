@@ -2,8 +2,6 @@
 
 A hybrid, crash-resistant **Friday Night Funkin' (FNF)** engine built for both **Desktop (Windows)** and **Android**, featuring multi-key support (1K–4K), a revamped ribbon-style Chart Editor, and built-in Psych Engine chart conversion.
 
-🔗 **Latest Releases:** [Download Nex Engine](https://github.com)
-
 ---
 
 ## ✨ Key Features
